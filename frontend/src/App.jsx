@@ -446,7 +446,7 @@ function App() {
               </span>
             </div>
             <p className="app-footer-contact">
-              Found a bug or an issue? Mail us at{' '}
+              Found a bug or an issue? Mail me at{' '}
               <a href="mailto:baikka.testlab@gmail.com">baikka.testlab@gmail.com</a>
             </p>
           </footer>

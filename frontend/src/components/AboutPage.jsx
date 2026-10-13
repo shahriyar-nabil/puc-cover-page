@@ -43,7 +43,7 @@ const AboutPage = ({ fixed, onBack }) => (
       <div className="about-section">
         <h2>Found a bug?</h2>
         <p>
-          If something looks wrong or stops working, mail us at{' '}
+          If something looks wrong or stops working, mail me at{' '}
           <a href="mailto:baikka.testlab@gmail.com">baikka.testlab@gmail.com</a>{' '}
           with what you were doing and what happened.
         </p>
