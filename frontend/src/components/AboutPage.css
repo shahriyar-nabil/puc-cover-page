@@ -1,0 +1,138 @@
+.about-page {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  padding: 32px 16px 60px;
+}
+
+.about-card {
+  width: 100%;
+  max-width: 640px;
+  background: #fff;
+  border-radius: 12px;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+  padding: 36px;
+  text-align: center;
+}
+
+.about-logo {
+  width: 160px;
+  height: 160px;
+  object-fit: contain;
+  margin-bottom: 16px;
+}
+
+.about-card h1 {
+  margin: 0 0 12px 0;
+  font-size: 24px;
+  color: #111827;
+}
+
+.about-lede {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #4b5563;
+  max-width: 480px;
+  margin: 0 auto 28px;
+}
+
+.about-section {
+  text-align: left;
+  padding: 18px 0;
+  border-top: 1px solid #eee;
+}
+
+.about-section h2 {
+  font-size: 13px;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  color: #6b7280;
+  margin: 0 0 8px 0;
+}
+
+.about-section p {
+  font-size: 13.5px;
+  line-height: 1.7;
+  color: #374151;
+  margin: 0 0 8px 0;
+}
+
+.about-section p:last-child {
+  margin-bottom: 0;
+}
+
+.about-section a {
+  color: #1d4ed8;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.about-disclaimer {
+  margin-top: 4px;
+  padding: 14px 16px;
+  border: 1px solid #e5e7eb;
+  border-top: 1px solid #e5e7eb;
+  border-radius: 8px;
+  background: #f9fafb;
+}
+
+.about-disclaimer h2 {
+  color: #9ca3af;
+}
+
+.about-disclaimer p {
+  color: #6b7280;
+  font-size: 12.5px;
+}
+
+.about-section a:hover {
+  text-decoration: underline;
+}
+
+
+
+.about-credit {
+  margin-top: 28px;
+  padding: 12px 20px;
+  font-size: 13px;
+  color: #6b7280;
+  background: #f9fafb;
+  border: 1px solid #eef0f3;
+  border-radius: 8px;
+  line-height: 1.6;
+}
+
+.about-credit strong {
+  color: #111827;
+  font-weight: 700;
+}
+
+.about-list {
+  margin: 0;
+  padding-left: 20px;
+  font-size: 13.5px;
+  line-height: 1.8;
+  color: #374151;
+}
+
+.about-back {
+  margin-top: 28px;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: 1px solid #d1d5db;
+  background: #f9fafb;
+  color: #374151;
+  font-weight: 600;
+  font-size: 13px;
+  cursor: pointer;
+}
+
+.about-back:hover {
+  background: #f3f4f6;
+}
+
+@media (max-width: 480px) {
+  .about-card {
+    padding: 24px 18px;
+  }
+}

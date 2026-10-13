@@ -1,0 +1,61 @@
+* {
+  box-sizing: border-box;
+}
+
+html, body {
+  margin: 0;
+  padding: 0;
+  /* This is a light-themed UI only — without this, phones/browsers in dark
+     mode render native pickers (select dropdowns, date pickers) with dark
+     backgrounds and light text, which clashes with the light form. */
+  color-scheme: light;
+}
+
+body {
+  font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+  background: #eef1f6;
+  color: #1a1a1a;
+}
+
+#root {
+  min-height: 100vh;
+}
+
+::selection {
+  background: #bfdbfe;
+}
+
+/* Cursor micro-interactions for every button: smooth hover lift and press-down. */
+button {
+  cursor: pointer;
+  transition:
+    transform 0.15s ease,
+    box-shadow 0.15s ease,
+    background-color 0.15s ease,
+    border-color 0.15s ease,
+    color 0.15s ease;
+}
+
+button:hover:not(:disabled) {
+  transform: translateY(-1px);
+}
+
+button:active:not(:disabled) {
+  transform: translateY(1px) scale(0.98);
+  transition-duration: 0.05s;
+}
+
+button:focus-visible {
+  outline: 2px solid #1d4ed8;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  button,
+  button:hover,
+  button:active {
+    transition: none;
+    transform: none;
+  }
+}
+

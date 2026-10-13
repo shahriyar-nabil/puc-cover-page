@@ -1,0 +1,169 @@
+.cp-page {
+  width: 210mm;
+  height: 297mm;
+  background: #ffffff;
+  margin: 0 auto;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.15);
+  overflow: hidden;
+}
+
+.cp-border {
+  position: relative;
+  margin: 14mm;
+  border: 1.5px solid #222;
+  min-height: calc(297mm - 28mm);
+  padding: 10mm 12mm;
+}
+
+.cp-corner {
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: #222;
+  border-style: solid;
+}
+.cp-corner-tl { top: -8px; left: -8px; border-width: 3px 0 0 3px; }
+.cp-corner-tr { top: -8px; right: -8px; border-width: 3px 3px 0 0; }
+.cp-corner-bl { bottom: -8px; left: -8px; border-width: 0 0 3px 3px; }
+.cp-corner-br { bottom: -8px; right: -8px; border-width: 0 3px 3px 0; }
+
+.cp-header {
+  text-align: center;
+  margin-bottom: 10mm;
+}
+
+.cp-logo {
+  height: 26mm;
+  object-fit: contain;
+  margin-bottom: 4mm;
+}
+
+.cp-university {
+  font-size: 22pt;
+  font-weight: 700;
+  margin: 2mm 0;
+  color: var(--accent, #1d4ed8);
+}
+
+.cp-department {
+  font-size: 12pt;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  text-decoration: underline;
+  margin: 3mm 0;
+  text-transform: uppercase;
+}
+
+.cp-report-type {
+  font-size: 14pt;
+  font-weight: 600;
+  text-decoration: underline;
+  margin: 3mm 0 0 0;
+}
+
+.cp-body {
+  font-size: 12pt;
+  line-height: 1.9;
+}
+
+.cp-row {
+  display: flex;
+  align-items: baseline;
+  gap: 4mm;
+}
+
+.cp-row-label {
+  width: 42mm;
+  flex-shrink: 0;
+  font-weight: 500;
+}
+
+.cp-row-colon {
+  width: 4mm;
+  flex-shrink: 0;
+}
+
+.cp-row-value {
+  flex: 1;
+  border-bottom: 1px dotted transparent;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.cp-empty {
+  color: #b6b6b6;
+}
+
+.cp-gap {
+  height: 6mm;
+}
+
+.cp-submitted-to {
+  display: flex;
+  flex-direction: column;
+  gap: 6mm;
+  flex: 1;
+}
+
+.cp-underline-value {
+  border-bottom: 1px solid #333;
+  padding-bottom: 1mm;
+  min-height: 5mm;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.cp-dept-line {
+  margin-left: 46mm;
+  margin-top: 6mm;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+.cp-dept-write-line {
+  width: 60mm;
+}
+
+.cp-submitted-by-label {
+  text-decoration: underline;
+  font-weight: 600;
+  margin-top: 1mm;
+}
+
+.cp-triple-row {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2mm;
+  padding-right: 10mm;
+}
+
+.cp-remark-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 4mm;
+  margin-top: 4mm;
+}
+
+.cp-remark-box {
+  flex: 1;
+  min-height: 18mm;
+  border: 1px solid #333;
+  padding: 2mm 3mm;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+
+/* Blank hand-writing template: dotted lines where values would be typed. */
+.cp-blank .cp-row-value {
+  border-bottom: 1px dotted #555;
+}
+
+.cp-write-line {
+  display: inline-block;
+  width: 20mm;
+  height: 1em;
+  border-bottom: 1px dotted #555;
+  vertical-align: text-bottom;
+}
+
