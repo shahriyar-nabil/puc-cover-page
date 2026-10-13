@@ -40,6 +40,15 @@ const AboutPage = ({ fixed, onBack }) => (
         </ul>
       </div>
 
+      <div className="about-section">
+        <h2>Found a bug?</h2>
+        <p>
+          If something looks wrong or stops working, mail us at{' '}
+          <a href="mailto:baikka.testlab@gmail.com">baikka.testlab@gmail.com</a>{' '}
+          with what you were doing and what happened.
+        </p>
+      </div>
+
       <div className="about-section about-disclaimer">
         <h2>Disclaimer</h2>
         <p>
